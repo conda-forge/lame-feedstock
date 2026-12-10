@@ -1,4 +1,4 @@
-{% set version = "4.0" %}
+{% set version = "4.1" %}
 
 package:
   name: lame
@@ -6,7 +6,7 @@ package:
 
 source:
   url: https://downloads.sourceforge.net/sourceforge/lame/lame-{{ version }}.tar.gz
-  sha256: 3df5124d5ad3a98312ffd7ba6a9b36230e4f8a3e66d3ce0f425e336c32d216eb
+  sha256: 9e429838b6f7d222c1c8b13aba22adf51a3dbb5e85ef835a1a9dc3d17967bb11
   patches:
     - fixup_windows_build.patch
     # Make the id3tag ucs2 helper prototypes visible to the frontend and give
@@ -20,7 +20,7 @@ source:
     - fix_missing_locale_include.patch
 
 build:
-  number: 2
+  number: 0
   run_exports:
     # seems to be minor version compatibility
     # https://abi-laboratory.pro/tracker/timeline/lame/
