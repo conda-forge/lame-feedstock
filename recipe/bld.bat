@@ -1,9 +1,9 @@
 @echo ON
 
-set "NMAKE_MACHINE="
-if "%target_platform%"=="win-arm64" set "NMAKE_MACHINE=MACHINE=/machine:ARM64"
+set "NMAKE_MACHINE=/machine:X64"
+if "%target_platform%"=="win-arm64" set "NMAKE_MACHINE=/machine:ARM64"
 
-nmake -f Makefile.MSVC MSVCVER=Win64 comp=msvc asm=yes %NMAKE_MACHINE% libmp3lame.dll lame.exe
+nmake -f Makefile.MSVC MSVCVER=Win64 MACHINE=%NMAKE_MACHINE% MPG123=YES "MPG123_DIR=%LIBRARY_INC%" libmp3lame.dll lame.exe
 if errorlevel 1 exit 1
 
 dir

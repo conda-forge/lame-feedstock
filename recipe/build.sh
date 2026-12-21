@@ -5,8 +5,7 @@ cp -f $BUILD_PREFIX/share/gnuconfig/config.* .
 
 ./configure --prefix=$PREFIX \
 	    --disable-dependency-tracking \
-	    --disable-debug \
-	    --enable-nasm
+	    --disable-debug
 
 make -j$CPU_COUNT
 make install -j$CPU_COUNT
